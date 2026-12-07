@@ -1,0 +1,5 @@
+.git                [32m (Status: 200)[0m [Size: 437]
+.git/config         [32m (Status: 200)[0m [Size: 92]
+.git/HEAD           [32m (Status: 200)[0m [Size: 21]
+.git/logs/          [32m (Status: 200)[0m [Size: 165]
+.git/index          [32m (Status: 200)[0m [Size: 289]
